@@ -1,0 +1,13 @@
+{
+  "date": "2026-05-24",
+  "signal_count": 1,
+  "signals": [
+    {
+      "title": "OpenAI releases new agent tooling",
+      "summary": "Developers can build more reliable agent workflows.",
+      "url": "https://example.com/openai-agent",
+      "source": "official",
+      "score": 50
+    }
+  ]
+}
